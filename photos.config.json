@@ -1,0 +1,9 @@
+{
+  "photos": [
+    { "name": "pages", "master": "pages", "ratio": "8:3", "width": 2688, "widths": [800, 1200, 1800, 2688], "position": "north", "quality": 52 },
+    { "name": "hands", "master": "hands", "ratio": "4:5", "width": 1792, "widths": [480, 800, 1200, 1792], "quality": 56 },
+    { "name": "table", "master": "table", "ratio": "16:9", "width": 2688, "widths": [900, 1400, 1800, 2688], "quality": 60 },
+    { "name": "table-tall", "master": "table-tall", "ratio": "3:4", "width": 1744, "widths": [480, 800, 1200], "quality": 58 },
+    { "name": "door", "master": "door", "ratio": "4:5", "width": 1792, "widths": [480, 800, 1200, 1792], "quality": 56 }
+  ]
+}
