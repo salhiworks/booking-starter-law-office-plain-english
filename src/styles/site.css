@@ -431,3 +431,17 @@
     text-wrap: balance;
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .site-header .wordmark { line-height: 1.1; }
+[data-name='long'] .site-header .wordmark { font-size: 1.0625rem; }
+/* The links stay on the paper half: beside them a long name takes two lines. */
+@media (min-width: 1100px) {
+  [data-name] .site-header .wordmark { max-width: 12.5rem; }
+  [data-name] .site-nav ul { gap: clamp(1rem, 1.6vw, 2rem); padding-inline-start: clamp(1.25rem, 2vw, 4rem); }
+}
+@media (min-width: 768px) {
+  [data-name] .site-header .wordmark { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .site-header .wordmark { font-size: 1rem; }
+  [data-name] .site-nav a { white-space: nowrap; }
+}

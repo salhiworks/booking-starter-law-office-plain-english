@@ -18,7 +18,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Okafor Lindqvist', maxLength: 28, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Okafor Lindqvist', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header.', default: null, aspectRatio: 4 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'The margin, the notes and the buttons. A deep colour works best. Text on it is chosen for you.', default: '#2539ae' },
       ],
